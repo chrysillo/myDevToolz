@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Response Search",
+  "version": "1.0.0",
+  "description": "DevTools panel to search the content of every network response.",
+  "action": {
+    "default_title": "Response Search",
+    "default_popup": "popup.html"
+  },
+  "devtools_page": "devtools.html",
+  "background": {
+    "service_worker": "background.js"
+  }
+}

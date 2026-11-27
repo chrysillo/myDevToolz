@@ -15,7 +15,7 @@ Adds a **Response Search** panel to DevTools that searches the body of every net
 ### Install
 
 1. Open `chrome://extensions`, turn on **Developer mode**
-2. **Load unpacked** → select the `response-search` folder
+2. **Load unpacked** → select the `myDevToolz` folder
 3. Open DevTools on any page → **Response Search** tab (it may be under the `»` overflow)
 
 Note: DevTools must be open while requests happen for them to be captured; reload the page if needed.
