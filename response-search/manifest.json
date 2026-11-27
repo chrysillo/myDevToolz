@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "Response Search",
+  "version": "1.0.0",
+  "description": "DevTools panel to search the content of every network response.",
+  "devtools_page": "devtools.html"
+}
